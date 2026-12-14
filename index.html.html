@@ -142,10 +142,10 @@ input.fld::placeholder{color:transparent}
 .fld:focus,.fld:focus-visible,.ddb:focus,.ddb:focus-visible{outline:none!important;box-shadow:none!important}
 .ic{position:absolute;top:calc(72.28% - var(--pw)*.016);width:3.2%;aspect-ratio:1;border-radius:50%}
 input.fld{font-size:var(--fs,16px);text-transform:uppercase;font-weight:500;width:calc(61.46% / var(--k,1));height:calc(4.18% / var(--k,1));padding:0 calc(var(--pw) * .0235 / var(--k,1));transform:scale(var(--k,1));transform-origin:0 0}
-.fld.dd{font-size:calc(var(--pw)*.030)}
+.fld.dd{font-size:calc(var(--pw)*.039)}
 .ddb{padding:0 calc(var(--pw)*.0235);text-transform:uppercase}
 .ddb span.ph{font-size:calc(var(--pw)*.024);text-transform:none}
-.ddl li{font-size:calc(var(--pw)*.032);text-transform:uppercase}
+.ddl li{font-size:calc(var(--pw)*.038);text-transform:uppercase}
 .lead{font-size:3.2cqw;font-weight:500;text-transform:uppercase;letter-spacing:.06em;margin-top:5cqw}
 [data-view=done] .rid{animation:pop .6s cubic-bezier(.2,1.4,.4,1) .45s backwards}
 @keyframes pop{from{transform:scale(.8);opacity:0}}
@@ -214,7 +214,7 @@ input.fld{font-size:var(--fs,16px);text-transform:uppercase;font-weight:500;widt
 (function(){
   var card=document.getElementById('card'),form=document.getElementById('reg');
   function route(){return location.hash==='#register'?'form':location.hash==='#admin'?'admin':'info'}
-  function fit(){var po=document.querySelector('#form .poster');if(!po)return;var pw=po.offsetWidth;if(!pw)return;var want=pw*0.030,fs=Math.max(16,want),f=document.getElementById('form');
+  function fit(){var po=document.querySelector('#form .poster');if(!po)return;var pw=po.offsetWidth;if(!pw)return;var want=pw*0.039,fs=Math.max(16,want),f=document.getElementById('form');
     f.style.setProperty('--fs',fs+'px');f.style.setProperty('--k',(want/fs).toFixed(4))}
   window.addEventListener('resize',fit);
   function show(v){fit();
